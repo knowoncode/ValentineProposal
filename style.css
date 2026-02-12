@@ -1,0 +1,105 @@
+:root {
+    --primary-pink: #ff85a2;
+    --soft-pink: #fbb1bd;
+    --dark-pink: #f25c7e;
+    --bg-gradient: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: var(--bg-gradient);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(242, 92, 126, 0.2);
+    max-width: 500px;
+    border: 2px solid var(--soft-pink);
+}
+
+.icon-main {
+    font-size: 3rem;
+    color: var(--dark-pink);
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: var(--dark-pink);
+    margin-bottom: 15px;
+}
+
+.proposal-text {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn-group {
+    position: relative;
+    height: 60px;
+}
+
+.btn {
+    padding: 12px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    outline: none;
+}
+
+.btn-yes {
+    background-color: var(--dark-pink);
+    color: white;
+    margin-right: 10px;
+}
+
+.btn-yes:hover {
+    background-color: #d81b60;
+    transform: scale(1.1);
+}
+
+.btn-no {
+    background-color: #eee;
+    color: #777;
+    position: absolute;
+}
+
+.hidden {
+    display: none;
+}
+
+.icon-success {
+    font-size: 4rem;
+    color: #ff4081;
+    display: block;
+    margin-bottom: 20px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}

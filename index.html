@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message For You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container" id="main-card">
+        <div class="card">
+            <i class="fas fa-envelope-open-heart icon-main"></i>
+            <h1>To My Beautiful Wife, Nishu</h1>
+            <p class="proposal-text">
+                Every day with you is a gift. You are my partner, my best friend, and my greatest love. 
+                Will you continue this beautiful journey of life with me forever?
+
+               <br> Note: if you press "<b>NO</b>" you will get surprise gift!! 😊
+            </p>
+            
+            <div class="btn-group">
+                <button id="yesBtn" class="btn btn-yes">YES <i class="fas fa-heart"></i></button>
+                <button id="noBtn" class="btn btn-no">NO <i class="fas fa-times"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container hidden" id="success-page">
+        <div class="card success-card">
+            <i class="fas fa-revolving-hearts icon-success"></i>
+            <h1>I Knew You'd Say Yes!<i class="fas fa-grin-hearts"></i> You don't want gift!! 😉 </h1>
+            <p>You make me the happiest person alive. I love you more than words can ever express. Cheers to us and our forever!</p>
+            <div class="sparkles">✨💖✨</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>
